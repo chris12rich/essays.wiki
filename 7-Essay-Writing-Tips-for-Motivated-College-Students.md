@@ -1,5 +1,3 @@
-![](https://pixabay.com/en/girl-elementary-schoolgirl-student-3041375/)
-
 Let’s face it: you’re more motivated to start learning a new programming language than to write an essay. The programming language will take a lot of time to master. The essay will only take a day or two. Then why do you find the simpler task more burdening? Why do you prefer ordering the essay from a service like [essaygeeks.co.uk](https://essaygeeks.co.uk/)? Maybe it’s because you’re not motivated?       
 Motivation – that’s the exact reason why you find essay assignments so challenging. When you get motivated enough, you’ll handle essays with great ease.
 The following tips are great for finding motivation and completing an essay like a champ:
